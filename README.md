@@ -1,7 +1,9 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/room-still.avif">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/room-mobile-dark.avif">
   <source media="(max-width: 600px)" srcset="assets/room-mobile.avif">
-  <img src="assets/room.avif" width="100%" alt="A quiet room with a yellow chair, a floor lamp and a plant. Sunlight moves across the wall and the lamp turns on in the evening, while each object is labelled and measured in turn.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.avif">
+  <img src="assets/room.avif" width="100%" alt="A phone shows a quiet room with a yellow chair, a floor lamp and a plant. The view moves into the screen, a day passes, and each object is labelled and measured in turn before the view pulls back out to the phone.">
 </picture>
 
 Hi, I'm Hassan. I make apps, mostly in Flutter.
